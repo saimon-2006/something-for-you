@@ -1,0 +1,363 @@
+<!DOCTYPE html>      
+<html lang="en">      
+<head>      
+<meta charset="UTF-8">      
+<meta name="viewport" content="width=device-width, initial-scale=1.0">      
+<title>For Soha prettiest girl ever✨</title>      
+<style>      
+    @import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Roboto:wght@300;400&display=swap');      
+      
+    body {      
+        margin: 0;      
+        padding: 0;      
+        font-family: 'Roboto', sans-serif;      
+        background: radial-gradient(circle at top, rgba(13,27,42,0.95) 0%, rgba(28,12,38,0.9) 35%, rgba(0,0,0,0.95) 100%),      
+                    linear-gradient(120deg, #1b1b2f, #16213e, #0f3460, #53354a);      
+        background-size: 400% 400%;      
+        animation: gradientShift 20s ease infinite;      
+        color: #fff;      
+        text-align: center;      
+        overflow-x: hidden;      
+        position: relative;      
+    }      
+      
+    /* Soft vignette for elegance */      
+    body::before {      
+        content: "";      
+        position: fixed;      
+        top: 0;      
+        left: 0;      
+        width: 100%;      
+        height: 100%;      
+        background: radial-gradient(circle, transparent 70%, rgba(0,0,0,0.6) 100%);      
+        pointer-events: none;      
+        z-index: 0;      
+    }      
+
+    /* Animated shimmer particles */
+    #particles {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        pointer-events: none;
+        z-index: 0;
+    }
+
+    @keyframes gradientShift {      
+        0% { background-position: 0% 50%; }      
+        50% { background-position: 100% 50%; }      
+        100% { background-position: 0% 50%; }      
+    }      
+      
+    /* Falling hearts */      
+    .heart {      
+        position: fixed;      
+        top: -50px;      
+        color: #ff4d6d;      
+        font-size: 24px;      
+        pointer-events: none;      
+        animation: fall linear forwards;      
+        z-index: 2;      
+    }      
+    @keyframes fall {      
+        to {      
+            transform: translateY(110vh);      
+            opacity: 0;      
+        }      
+    }      
+      
+    /* Lock screen */      
+    #lockScreen {      
+        display: flex;      
+        flex-direction: column;      
+        justify-content: center;      
+        align-items: center;      
+        height: 100vh;      
+        padding: 20px;      
+        z-index: 1;      
+        position: relative;
+    }      
+    #lockScreen img {      
+        width: 180px;      
+        animation: float 3s ease-in-out infinite;      
+        margin-bottom: 20px;      
+    }      
+    #passInput {      
+        padding: 10px;      
+        border-radius: 15px;      
+        border: none;      
+        font-size: 1em;      
+        text-align: center;      
+        outline: none;      
+    }      
+    #unlockBtn {      
+        background-color: #f9d342;      
+        color: #000;      
+        border: none;      
+        padding: 10px 20px;      
+        font-size: 1em;      
+        border-radius: 20px;      
+        cursor: pointer;      
+        margin-top: 15px;      
+    }      
+    #unlockBtn:hover {      
+        background-color: #ffd85d;      
+    }      
+    .error {      
+        margin-top: 10px;      
+        color: #ff8080;      
+        font-size: 0.9em;      
+    }      
+      
+    /* Main letter content */      
+    .container {      
+        max-width: 700px;      
+        margin: auto;      
+        padding: 30px;      
+        display: none;      
+        opacity: 0;      
+        transition: opacity 1s ease;      
+        position: relative;      
+        z-index: 1;      
+    }      
+    .container.show {      
+        display: block;      
+        opacity: 1;      
+    }      
+    h1 {      
+        font-family: 'Great Vibes', cursive;      
+        font-size: 3em;      
+        color: #f9d342;      
+    }      
+    .teddy {      
+        width: 150px;      
+        margin: 15px auto;      
+        display: block;      
+        animation: float 3s ease-in-out infinite;      
+    }      
+    @keyframes float {      
+        0%, 100% { transform: translateY(0); }      
+        50% { transform: translateY(-10px); }      
+    }      
+    .bismillah {      
+        margin-top: 20px;      
+        font-size: 1.2em;      
+        color: #ffd6a5;      
+        font-style: italic;      
+    }      
+    .part {      
+        display: none;      
+        opacity: 0;      
+        transition: opacity 1s ease;      
+        font-size: 1.05em;      
+        margin: 20px 0;      
+    }      
+    .part.show {      
+        display: block;      
+        opacity: 1;      
+    }      
+    .title {      
+        font-family: 'Great Vibes', cursive;      
+        color: #ffd6a5;      
+        font-size: 1.6em;      
+        margin-bottom: 8px;      
+    }      
+    button {      
+        background-color: #f9d342;      
+        color: #000;      
+        border: none;      
+        padding: 10px 20px;      
+        font-size: 1em;      
+        border-radius: 20px;      
+        cursor: pointer;      
+        margin-top: 20px;      
+    }      
+    button:hover {      
+        background-color: #ffd85d;      
+    }      
+    footer {      
+        margin-top: 30px;      
+        font-size: 0.9em;      
+        color: #aaa;      
+    }      
+</style>      
+</head>      
+<body>      
+
+<!-- Animated particle background canvas -->
+<canvas id="particles"></canvas>
+      
+<!-- Lock screen -->      
+<div id="lockScreen">      
+    <img src="https://tenor.com/view/bearish-bearish-af-bearishaf-bear-teddy-gif-11927516832766177228.gif" alt="Teddy Bear">      
+    <h2 style="font-family:'Great Vibes',cursive;color:#ffd6a5;">Enter Passcode 💌</h2>      
+    <input type="password" id="passInput" placeholder="Type here..." />      
+    <button id="unlockBtn">Unlock</button>      
+    <div class="error" id="errorMsg"></div>      
+</div>      
+      
+<!-- Main content -->      
+<div class="container" id="mainContent">      
+    <h1>For Soha prettiest girl ever✨</h1>      
+    <img class="teddy" src="https://tenor.com/view/dance-kiss-video-sad-love-sorry-gif-2041647800164851984.gif" alt="Teddy Bear">      
+    <div class="bismillah">﷽</div>      
+      
+    <div id="parts">      
+        <div class="part show">      
+            <div class="title">💌 A Confession for prettiest girl ever I seen</div>      
+            Assalamualaikum Soha,      
+        </div>      
+        <div class="part">      
+            <div class="title">🌸 Precious Stranger</div>      
+            I know… right now I’m only a stranger to you, you don’t speak to strangers — that’s exactly what makes you unique, precious… different. ✨      
+        </div>      
+        <div class="part">      
+            <div class="title">🌙 Eyes of Moon</div>      
+            Still… somehow, you slipped into my thoughts. Your eyes like shine more than moon 👀 they stole my sleep, this eyez snatch my imagination, and no matter how much I try to distract from those eyes Ahhhh!!!!😣 they don’t let me go.      
+        </div>      
+        <div class="part">      
+            <div class="title">🤍 My Promises</div>      
+            I’m not here with games or fake promises. I’m not here to fabricate  stories or something like that. Can i assure you that  gf-bf stories of today mean nothing to me. You mean to me like the partner until my last breathe 😣 My heart believes in only one way that In sha Allah i will make you Perfect for mine. Never be spoiled and always keep you  crystal clear.💖      
+        </div>      
+        <div class="part">      
+            <div class="title">😇 My Prayer</div>      
+            When Every time I stand in prayer… in Tahajjud, in sujood… I whisper: “Ya Allah… if she is not perfect for me then please make her perfect for me. You know what's in my heart. I can't live without her Shining eyes😞 ”      
+        </div>      
+        <div class="part">      
+            <div class="title">💦 Pure Water</div>      
+            You know you are like 'water' for me cause ' water' is such a element that when we get it of It's first conditions it’s very crystal clear and pure.  But when anyone use it roughly it’s turns into worst water. And this time i want to save you before anyone use you roughly and always keep you crystal clear! ✨💖      
+        </div>      
+        <div class="part">      
+            <div class="title">✨ Expensive for Me</div>      
+            Please note that " you are not a toy that i want it-- bought it-- played it--- and at a time need to fell it!!! " you are not a toy,,, you are such  so expensive for me!!!✨😇. As you are the best creation of Allah So, I will try my best to keep you always crystal clear. Always try to protect you From All kinds of fear Against you!       
+I know you are most adorable and most valuable as a daughter of your father and mother! Cause I also have a sister and Also a Universe ( Ammi) ✨. So why and how i would disrespect you???  😞.      
+        </div>      
+        <div class="part">      
+            <div class="title">🕊️ Just 0.1% Trust</div>       
+            I honestly want you in a halal way.      
+Please, free me from my weird imaginations – that’s all I hope for.I will never force you – force is not in my nature. You have the right to your own opinion, your own decisions, your own choices. I will always respect your priorities.      
+And for me, just 0.1% trust is enough.      
+If you permit In Sha Allah I will treat you  Like Khadiza (Ra:)  And Ali-Fatima(Ra:) 😣✨      
+And the last dance:      
+“In the race of beauty and wealth, choose imaan and character.”      
+✨☄️      
+         <div class="part">      
+                  <div class="title">Unique Style confession😇</div>       
+                I make it for you from root of my  heart by unique programming webpage 😇stranger ting for your cordial reply pretty 😘
+ </div>
+        
+        </div>      
+        <div class="part">      
+            <footer>— From Someone Who Prays For You 🌙</footer>      
+        </div>      
+    </div>      
+    <button id="nextBtn">Tap to Continue ➜</button>      
+</div>      
+      
+<audio autoplay loop>      
+  <source src="https://cdn.pixabay.com/audio/2022/09/06/audio_9cc6dfb0d2.mp3" type="audio/mpeg">      
+</audio>      
+      
+<script>      
+    // Lock screen functionality      
+    document.getElementById('unlockBtn').addEventListener('click', () => {      
+        const pass = document.getElementById('passInput').value.trim().toLowerCase();      
+        if (pass === 'soha') {      
+            document.getElementById('lockScreen').style.display = 'none';      
+            const main = document.getElementById('mainContent');      
+            main.classList.add('show');      
+            startHearts(); // start hearts after unlock      
+        } else {      
+            document.getElementById('errorMsg').textContent = '❌ Wrong passcode, try again!';      
+        }      
+    });      
+      
+    // Letter navigation      
+    let current = 0;      
+    const parts = document.querySelectorAll('.part');      
+    const nextBtn = document.getElementById('nextBtn');      
+      
+    nextBtn.addEventListener('click', () => {      
+        if (current < parts.length - 1) {      
+            current++;      
+            parts[current].classList.add('show');      
+        }      
+        if (current === parts.length - 1) {      
+            nextBtn.style.display = 'none';      
+        }      
+    });      
+      
+    // Falling hearts animation      
+    function startHearts() {      
+        setInterval(() => {      
+            const heart = document.createElement('div');      
+            heart.classList.add('heart');      
+            heart.textContent = '❤️';      
+            heart.style.left = Math.random() * 100 + 'vw';      
+            heart.style.fontSize = (Math.random() * 16 + 16) + 'px';      
+            heart.style.animationDuration = (Math.random() * 3 + 3) + 's';      
+            document.body.appendChild(heart);      
+            setTimeout(() => heart.remove(), 6000);      
+        }, 400);      
+    }      
+
+    // Particle background animation
+    const canvas = document.getElementById('particles');
+    const ctx = canvas.getContext('2d');
+    let particlesArray;
+
+    canvas.width = window.innerWidth;
+    canvas.height = window.innerHeight;
+
+    window.addEventListener('resize', function(){
+        canvas.width = window.innerWidth;
+        canvas.height = window.innerHeight;
+        init();
+    });
+
+    class Particle {
+        constructor(){
+            this.x = Math.random() * canvas.width;
+            this.y = Math.random() * canvas.height;
+            this.size = Math.random() * 2 + 1;
+            this.speedX = (Math.random() - 0.5) * 0.5;
+            this.speedY = (Math.random() - 0.5) * 0.5;
+        }
+        update(){
+            this.x += this.speedX;
+            this.y += this.speedY;
+            if(this.x < 0 || this.x > canvas.width) this.speedX *= -1;
+            if(this.y < 0 || this.y > canvas.height) this.speedY *= -1;
+        }
+        draw(){
+            ctx.fillStyle = 'rgba(255, 255, 255, 0.8)';
+            ctx.beginPath();
+            ctx.arc(this.x, this.y, this.size, 0, Math.PI * 2);
+            ctx.fill();
+        }
+    }
+
+    function init(){
+        particlesArray = [];
+        for(let i = 0; i < 80; i++){
+            particlesArray.push(new Particle());
+        }
+    }
+
+    function animate(){
+        ctx.clearRect(0,0,canvas.width,canvas.height);
+        particlesArray.forEach(p => {
+            p.update();
+            p.draw();
+        });
+        requestAnimationFrame(animate);
+    }
+
+    init();
+    animate();
+</script>      
+      
+</body>      
+</html>
